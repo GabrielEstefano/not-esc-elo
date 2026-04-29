@@ -1,0 +1,115 @@
+body
+{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container
+{
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 100vh;
+}
+
+.menuTopo
+{
+    z-index: 1000;
+    grid-column: 1/4;
+    grid-row: 1;
+    background-color: #026131;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    border: solid 1px #026131;
+    padding: 20px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.cabecalho
+{
+    grid-column: 1/4;
+    grid-row: 2;
+    background-color: #009B4D;
+    position: relative;
+    top: 0;
+    border: solid 1px #026131;
+    padding: 5px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.barraLatEsq
+{
+    position: sticky;
+    position: -webkit-sticky;
+    grid-column: 1/2;
+    grid-row: 3;
+    background-color: #7a0303;
+    padding: 20px;
+}
+
+.conteudo
+{
+    grid-column: 2/3;
+    grid-row: 3;
+    background-color: #9b8f74;
+    padding: 20px;
+}
+
+.barraLatDir
+{
+    position: sticky;
+    position: -webkit-sticky;
+    grid-column: 3/4;
+    grid-row: 3;
+    background-color: #b89405;
+    padding: 20px;
+}
+
+.rodape
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    grid-column: 1/4;
+    grid-row: 4;
+    position: relative;
+    height: 100px;
+    background-color: #009B4D;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto 1fr;
+}
+
+.contato
+{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contato2
+{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contMat
+{
+    flex-direction: column;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.contMat imgPrim
+{
+    width: 40%;
+}
+
+.contMat p
+{
+    width: 60%;
+}
